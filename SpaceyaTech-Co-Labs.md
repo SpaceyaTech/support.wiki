@@ -29,6 +29,6 @@ How to contact Product Owner |  |
 
 | | Whatsapp on: +254 705 841 834|
 
-Project Owner git username: javaspeak
+Project Owner git username:  [Javaspeak](https://github.com/javaspeak)  ![GitHub followers](https://img.shields.io/github/followers/javaspeak?label=javaspeak&style=social)
 
 
